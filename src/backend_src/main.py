@@ -15,8 +15,6 @@ settings = Settings()
 
 if __name__ == "__main__":
     import uvicorn
-import utils.transport
-import utils.session
     uvicorn.run(
         "src.backend_src.main:app",
         host=settings.API_HOST,

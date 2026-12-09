@@ -7,8 +7,6 @@ import streamlit as st
 import requests
 from src.frontend_src.config.frontend_settings import Settings
 
-import utils.transport
-import utils.session
 settings = Settings()
 
 st.set_page_config(
